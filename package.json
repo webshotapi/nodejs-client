@@ -1,6 +1,6 @@
 {
   "name": "@webshotapi/client",
-  "version": "2.0.15",
+  "version": "2.0.16",
   "description": "Take screenshot and save image in JPG, PNG, PDF. You can also extract selectors for all HTML elements with coordinates and css styles after browser rendering. Remove cookies popup before take screenshot",
   "main": "dist/index.js",
   "license": "MIT",
@@ -30,7 +30,7 @@
   ],
   "homepage": "https://webshotapi.com",
   "dependencies": {
-    "rest-api-client-framework": "^1.0.10"
+    "rest-api-client-framework": "^1.0.11"
   },
   "files": [
     "dist"
@@ -44,9 +44,6 @@
     "@aws-sdk/s3-request-presigner": "^3.1189.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
-    "eslint": "^10.17.0",
     "jest": "^30.5.2",
     "jimp": "^2.3.1",
     "nodemon": "^3.1.14",
